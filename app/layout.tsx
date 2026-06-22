@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   keywords: ["เว็บคำนวนเงินที่ต้องแชร์กัน", "แชร์เงิน", "แชร์เงินกัน", "คำนวนเงิน", "คำนวนเงินที่ต้องแชร์กัน"],
   authors: [{ name: "Rujiradaa", url: "https://github.com/s6852d10028-star" }],
 };
-
+//
 export default function RootLayout({
   children,
 }: Readonly<{
